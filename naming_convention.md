@@ -5,23 +5,17 @@
 
 - Network: for managing network connections and settings
 
-- Display: for configuring display settings such as resolution and overscan
+- Utility: for accessing advanced options and features
 
-- Interfaces: for enabling or disabling hardware interfaces such as camera, SSH, and SPI
-
-- Performance: for adjusting performance-related settings such as overclocking and memory split
-
-- Localization: for setting up language, keyboard, and regional settings
-
-- Advanced: for accessing advanced options and features
+- Access: for end-user customizations  
 
 ## File Naming
 ### category_does_menuname.
-* advance_install_desktops.sh
-* advance_install_system.sh
-* systems_config_boardled.sh
+* access_install_desktops.sh
+* system_install_system.sh
+* system_config_boardled.sh
 * network_config_wirerless.sh
-* utiilty_config_storage.sh
+* systme_config_storage.sh
 * utility_test_benchmark.sh
 
 
