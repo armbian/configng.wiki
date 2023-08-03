@@ -2,11 +2,25 @@
 uses either whiptail or dialog TUI depending on what is available on the system.
 
 ## usage
+### Ok message box
+Example ok message pipe `jampi-config -m `
 ```bash 
-echo "this is jampi-config ok window" | jampi-config message
+echo "this is jampi-config ok window" | jampi-config -o
 ```
-![newt wiptail results](https://cdn.discordapp.com/attachments/984851337768497242/1130368613027688538/image.png)
+<img width="639" alt="image" src="https://github.com/armbian/configng/assets/2831630/41f8c16f-dde3-4e7d-8b51-e835f9c7246a">
+
+
 the following will output the boot up time 
 ```bash 
- systemd-analyze | jampi-config message
+ systemd-analyze | jampi-config -o
 ```
+<img width="639" alt="image" src="https://github.com/armbian/configng/assets/2831630/84d2a613-8036-4901-af1f-bf4231527285">
+
+### Menu selection box
+Example Menu pipe `jampi-config -m `
+```bash 
+apt-cache search desktop | grep -i -e "\-desktop-full " -e "\-desktop-environment " | awk -F "- " '{print $1, $2}' | jampi-config -m
+```
+<img width="639" alt="image" src="https://github.com/armbian/configng/assets/2831630/fff297a8-bfb3-443f-a078-379b1fecfaa6">
+
+Output: `You chose: cinnamon-desktop-environment`
