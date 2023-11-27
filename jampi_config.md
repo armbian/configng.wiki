@@ -1,11 +1,11 @@
-# jampi-config 
+# armbian-interface 
 uses either whiptail or dialog TUI depending on what is available on the system.
 
 ## usage
 ### Ok message box
-Example ok message pipe `jampi-config -m `
+Example ok message pipe `armbian-interface -o `
 ```bash 
-echo "this is jampi-config ok window" | jampi-config -o
+echo "this is armbian-interface ok window" | jampi-config -o
 ```
 <img width="639" alt="image" src="https://github.com/armbian/configng/assets/2831630/41f8c16f-dde3-4e7d-8b51-e835f9c7246a">
 
