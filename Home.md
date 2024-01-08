@@ -1,5 +1,5 @@
 # Framework 
-## Refactoring 
+## A request from the developers
 ### Overview
 Configuring HW/SW Aspects of Armbian As developers, we aim to refactor the framework for configuring hardware (HW) and software (SW) aspects of Armbian. The goal is to achieve a modular, **_parameter-driven Command Line Interface (CLI)_**, dialog, and ~~X-based engine~~. We also aim to provide help for each command accessible from both CLI and menus, implement a mechanism for automated functionality testing, enable software deployment with GitHub actions, and maintain a modular design that facilitates the addition of new software titles or functionality.
 
@@ -9,14 +9,14 @@ As an end user, the functions will be categorized into three levels:
 - Intermediate: Functions in the middle
 - Advanced: Exposed all functions
 
-This approach ensures that users do not need to think more than necessary, providing a streamlined experience.
+This approach ~~ensures that users do not need to think more than necessary , providing a streamlined~~ experience.
 
 ### Proposed Features
 
-1. **Parameter-Driven CLI, Dialog, and X-Based Engine**
+1. **Parameter-Driven CLI, Dialog, and ~~X-Based Engine~~**
    - Implement parameter-driven CLI 
    - Develop dialog-based engine
-   - Create an X-based engine
+   - ~~Create an X-based engine~~ Use exiting
 
 2. **Help Mechanism**
    - Provide help for each command in the CLI
@@ -34,27 +34,20 @@ This approach ensures that users do not need to think more than necessary, provi
 
 ### Milestones
 
-#### Milestone 1: CLI and Basic Functionality
+#### Milestones
 - [x] Parameter-driven CLI
+  - [x] `armbian-configng string=string`
+  - [x] `armbian-configng -o, --option`
 - [x] Help for basic commands
+  - [x] `armbian-configng help`
+  - [x] `armbian-configng -h`
+  - [x] `armbian-configng --help`
 - [x] Core functionality for basic level users
-
-#### Milestone 2: Dialog and Intermediate Features
-- [x] Dialog-based engine
-- [ ] Help accessible from menus
-- [x] Intermediate-level functionality
-
-#### Milestone 3: X-Based Engine and Advanced Features
-- [x] X-based engine 
-- [x] Help accessible from CLI
-- [ ] Advanced-level functionality
-
-#### Milestone 4: Automated Testing and Deployment
-- [x] Mechanism for automated functionality testing
+- [x] Dialog-based engine  
+  - [x] [armbian-interface](https://github.com/armbian/configng/wiki/armbian%E2%80%90interface)
 - [x] Software deployment with ~~Ansible~~ GitHub actions
-
-#### Milestone 5: Modular Design
 - [x] Modular architecture in place
+  - [x] Dynamically Scans lib/armbian-configng/*/*
 - [x] Ease of adding new software titles or functionality
 
 ## Additional Notes
