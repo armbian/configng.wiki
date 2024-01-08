@@ -1,23 +1,10 @@
 # Naming Convention
 
 ## Categories
-- System: for configuring system-wide settings such as hostname, password, and time zone
-
-- Network: for managing network connections and settings
-
-- Utility: for accessing advanced options and features
-
-- Access: for end-user customizations  
-
-## File Naming
-### category_does_menuname.
-* access_install_desktops.sh
-* system_install_system.sh
-* system_config_boardled.sh
-* network_config_wirerless.sh
-* systme_config_storage.sh
-* utility_test_benchmark.sh
-
+1. Network  - Ethernet Wireless Bluetooth Access Point    
+2. Locales  - Locale Language Region Time Keyboard      
+3. System   - System and Security                        
+4. SoftWare - Third-party applications                 
 
 # Function Naming Convention
 
@@ -44,10 +31,7 @@ Please use these prefixes consistently when naming functions in this project.
 ## Base Example.
 potentially build to any of the with previous
 ```bash
-#
-# @Usage: $filename [-h]
-#  -h   This Help message
-# 
+
 ```
 
 
