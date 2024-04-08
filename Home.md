@@ -3,10 +3,6 @@
 Utility for configuring your board, adjusting services and installing applications.
 
 
-<div align="center">
-    <img src="https://raw.githubusercontent.com/Tearran/configng/main/images/logo.svg" alt="Logo">
-</div>
-
 ***
  
 To Configure and change global sytem settings, run the following command:
@@ -23,7 +19,7 @@ To use the utility as a user, run the following command:
 ***
 
 Following was updated on:
-Mon Apr  8 10:03:05 AM MST 2024.
+Mon Apr  8 10:12:59 AM MST 2024.
 
 ***
 
