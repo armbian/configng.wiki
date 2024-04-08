@@ -5,7 +5,7 @@ A list of the heper function ie bash prosedures used in Jobs file.
 | Feature | Description | Credit | Reference | Documents | Status |
 |:------- | ----------- | ----------- |:---------:|:---------:|:------:|
 | set_runtime_variables | Run time varibales Migrated procedures from Armbian config. | Igor Pecovnik | [Source](https://github.com/Tearran/configng/blob/main/config.ng.functions.sh#L136) | X | active | 
-| see_function_table_md | Generate this markdown table of all module_options | Tearran | [Source](https://github.com/Tearran/configng/blob/main/config.ng.functions.sh#273) | X | Candidate | 
+| see_function_table_md | Generate this markdown table of all module_options | Tearran | X | X | source link Needed | 
 | show_menu | Display a menu from pipe | Joey Turner | [Source](https://github.com/Tearran/configng/blob/main/config.ng.functions.sh#L550) | X | WIP | 
 | generate_top_menu | Build the main menu from a object | Joey Turner | [Source](https://github.com/Tearran/configng/blob/main/config.ng.functions.sh#L370) | X | Candidate | 
 | is_package_manager_running | Migrated procedures from Armbian config. | Igor Pecovnik | [Source](https://github.com/Tearran/configng/blob/main/config.ng.functions.sh#L111) | X | active | 

@@ -23,7 +23,7 @@ To use the utility as a user, run the following command:
 ***
 
 Following was updated on:
-Mon Apr  8 12:52:32 AM MST 2024.
+Mon Apr  8 01:04:58 AM MST 2024.
 
 ***
 
@@ -37,10 +37,10 @@ Prosedures Testing grounds (WIP)
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| T00 | Check Colors (beta) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#T00) | Ref or doc Needed |
-| T01 | Chack if apt up to date (beta) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#T01) | Ref or doc Needed |
-| T02 | Yes/NO,Check for internet and OK message box (stable) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#T02) | Ref or doc Needed |
-| T02 | GUI Poof of consept (alpha) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#T02) | Ref or doc Needed |
+| T00 | Check Colors (beta) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##T00) | Ref or doc Needed |
+| T01 | Chack if apt up to date (beta) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##T01) | Ref or doc Needed |
+| T02 | Yes/NO,Check for internet and OK message box (stable) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##T02) | Ref or doc Needed |
+| T02 | GUI Poof of consept (alpha) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##T02) | Ref or doc Needed |
 
 
 ## System
@@ -49,9 +49,9 @@ System wide and admin settings
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| S01 | Enable Armbina kernal upgrades |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#S01) | Ref or doc Needed |
-| S02 | Disable Armbina kernal upgrades |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#S02) | Ref or doc Needed |
-| S03 | Edit the boot enviroment (WIP) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#S03) | Ref or doc Needed |
+| S01 | Enable Armbina kernal upgrades |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##S01) | Ref or doc Needed |
+| S02 | Disable Armbina kernal upgrades |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##S02) | Ref or doc Needed |
+| S03 | Edit the boot enviroment (WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##S03) | Ref or doc Needed |
 
 
 ## Network
@@ -60,15 +60,15 @@ Wireless, Ethernet, and Network settings
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| BT0 | Install Bluetooth support |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#BT0) | Ref or doc Needed |
-| BT1 | Remove Bluetooth support |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#BT1) | Ref or doc Needed |
-| BT3 | Bluetooth Discover |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#BT3) | Ref or doc Needed |
-| IR0 | Install Infrared support |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#IR0) | Ref or doc Needed |
-| IR1 | Uninstall Infrared support |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#IR1) | Ref or doc Needed |
-| N00 | Manage wifi network connections |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#N00) | Ref or doc Needed |
-| N01 | Advanced Edit /etc/network/interface |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#N01) | Ref or doc Needed |
-| N02 | Disconect and forget all wifi connections (Advanced) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#N02) | Ref or doc Needed |
-| N03 | Toggle system IPv6/IPv4 internet protical |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#N03) | Ref or doc Needed |
+| BT0 | Install Bluetooth support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##BT0) | Ref or doc Needed |
+| BT1 | Remove Bluetooth support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##BT1) | Ref or doc Needed |
+| BT3 | Bluetooth Discover |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##BT3) | Ref or doc Needed |
+| IR0 | Install Infrared support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##IR0) | Ref or doc Needed |
+| IR1 | Uninstall Infrared support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##IR1) | Ref or doc Needed |
+| N00 | Manage wifi network connections |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##N00) | Ref or doc Needed |
+| N01 | Advanced Edit /etc/network/interface |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##N01) | Ref or doc Needed |
+| N02 | Disconect and forget all wifi connections (Advanced) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##N02) | Ref or doc Needed |
+| N03 | Toggle system IPv6/IPv4 internet protical |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##N03) | Ref or doc Needed |
 
 
 ## Localisation
@@ -77,10 +77,10 @@ Localisation
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| L00 | Change Globla timezone (WIP) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#L00) | Ref or doc Needed |
-| L01 | Change Locales reconfigure the language and charitorset |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#L01) | Ref or doc Needed |
-| L02 | Change Keyboard layout |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#L02) | Ref or doc Needed |
-| L03 | Change APT mirrors |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#L03) | Ref or doc Needed |
+| L00 | Change Globla timezone (WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##L00) | Ref or doc Needed |
+| L01 | Change Locales reconfigure the language and charitorset |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##L01) | Ref or doc Needed |
+| L02 | Change Keyboard layout |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##L02) | Ref or doc Needed |
+| L03 | Change APT mirrors |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##L03) | Ref or doc Needed |
 
 
 ## Software
@@ -89,8 +89,8 @@ Run/Install 3rd party apllications
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| I00 | Update Application Repository |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#I00) | Ref or doc Needed |
-| I01 | CLI System Monitor |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#I01) | Ref or doc Needed |
+| I00 | Update Application Repository |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##I00) | Ref or doc Needed |
+| I01 | CLI System Monitor |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##I01) | Ref or doc Needed |
 
 
 ## Downloads
@@ -99,7 +99,7 @@ Run/Install 3rd party apllications
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| R00 | CLI System Monitor |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#R00) | Ref or doc Needed |
+| R00 | CLI System Monitor |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##R00) | Ref or doc Needed |
 
 
 ## Help
@@ -108,8 +108,8 @@ About this app
 
 | Job ID | Description | Credit | Reference | Documents | Status |
 |:------ | ----------- | ----------- | --------- | --------- | ------:|
-| H00 | About This systme. (WIP) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#H00) | Ref or doc Needed |
-| H02 | List of Config function(WIP) |  | X | [wiki](https://github.com/Tearran/configng/wiki/Functions#H02) | Ref or doc Needed |
+| H00 | About This systme. (WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##H00) | Ref or doc Needed |
+| H02 | List of Config function(WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu##H02) | Ref or doc Needed |
 
 ***
 
