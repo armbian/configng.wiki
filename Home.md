@@ -9,12 +9,12 @@ Utility for configuring your board, adjusting services and installing applicatio
 
 ***
  
-To Configure and change global sytem settings, run the following command: with sudo
+To Configure and change global sytem settings, run the following command:
+start as sudo user
 ~~~
-./armbian-configng
+sudo ./armbian-configng
 ~~~
-
-# Start as non-root user
+Or to Start as non-root user
 To use the utility as a user, run the following command:
 ~~~
 ./armbian-configng
@@ -23,7 +23,7 @@ To use the utility as a user, run the following command:
 ***
 
 Following was updated on:
-Mon Apr  8 02:40:59 AM MST 2024.
+Mon Apr  8 10:03:05 AM MST 2024.
 
 ***
 
