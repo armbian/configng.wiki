@@ -1,6 +1,0 @@
-# Format Outputs
-
-## Markdown
-
-
-
