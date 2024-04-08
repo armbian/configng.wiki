@@ -2,60 +2,6 @@
 # Armbian-config Menu list.
 armbian-config jobs list.
 
-### T00
-
-Check Colors (beta)
-
-Jobs:
-
-~~~
-get_user_continue "Change background procedure
-'set_colors #' number 0-7
-Do you want to continue?" process_input
-for i in {0..7}; do set_colors $i && echo Color code $i | show_infobox; done;
-clear && set_colors 0 ; show_message <<< 'Colors 0-7 test complete' ;
-~~~
-
-### T01
-
-Chack if apt up to date (beta)
-
-Jobs:
-
-~~~
-echo "Usage:
- see_current_apt | show_message ; " | show_message 
-see_current_apt | show_message ; 
-~~~
-
-### T02
-
-Yes/NO,Check for internet and OK message box (stable)
-
-Jobs:
-
-~~~
-get_user_continue "Usage:
-	'see_ping | show_message'
-
- Continue?" process_input
-see_ping  | show_message
-~~~
-
-### T02
-
-GUI Poof of consept (alpha)
-
-Jobs:
-
-~~~
-get_user_continue "Usage:
-	This will launch a Xorg dialog input.
-
- Continue?" process_input
-desktop_keyboard
-~~~
-
 ### S01
 
 Enable Armbina kernal upgrades

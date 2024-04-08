@@ -23,7 +23,7 @@ To use the utility as a user, run the following command:
 ***
 
 Following was updated on:
-Mon Apr  8 01:11:00 AM MST 2024.
+Mon Apr  8 02:14:39 AM MST 2024.
 
 ***
 
@@ -31,85 +31,49 @@ Mon Apr  8 01:11:00 AM MST 2024.
 
 
 
-## Development
-
-Prosedures Testing grounds (WIP)
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| t00 | Check Colors (beta) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#t00) | Ref or doc Needed |
-| t01 | Chack if apt up to date (beta) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#t01) | Ref or doc Needed |
-| t02 | Yes/NO,Check for internet and OK message box (stable) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#t02) | Ref or doc Needed |
-| t02 | GUI Poof of consept (alpha) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#t02) | Ref or doc Needed |
+| System | ID | Description | Documents | Status |
+|:------ | -- | ----------- | --------- | ------:|
+| | s01 | Enable Armbina kernal upgrades | [wiki](https://github.com/armbian/configng/wiki/Menu#s01) | Ref or doc Needed |
+| | s02 | Disable Armbina kernal upgrades | [wiki](https://github.com/armbian/configng/wiki/Menu#s02) | Ref or doc Needed |
+| | s03 | Edit the boot enviroment (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#s03) | Ref or doc Needed |
 
 
-## System
-
-System wide and admin settings
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| s01 | Enable Armbina kernal upgrades |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#s01) | Ref or doc Needed |
-| s02 | Disable Armbina kernal upgrades |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#s02) | Ref or doc Needed |
-| s03 | Edit the boot enviroment (WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#s03) | Ref or doc Needed |
-
-
-## Network
-
-Wireless, Ethernet, and Network settings
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| bt0 | Install Bluetooth support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#bt0) | Ref or doc Needed |
-| bt1 | Remove Bluetooth support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#bt1) | Ref or doc Needed |
-| bt3 | Bluetooth Discover |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#bt3) | Ref or doc Needed |
-| ir0 | Install Infrared support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#ir0) | Ref or doc Needed |
-| ir1 | Uninstall Infrared support |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#ir1) | Ref or doc Needed |
-| n00 | Manage wifi network connections |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#n00) | Ref or doc Needed |
-| n01 | Advanced Edit /etc/network/interface |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#n01) | Ref or doc Needed |
-| n02 | Disconect and forget all wifi connections (Advanced) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#n02) | Ref or doc Needed |
-| n03 | Toggle system IPv6/IPv4 internet protical |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#n03) | Ref or doc Needed |
+| Network | ID | Description | Documents | Status |
+|:------ | -- | ----------- | --------- | ------:|
+| | bt0 | Install Bluetooth support | [wiki](https://github.com/armbian/configng/wiki/Menu#bt0) | Ref or doc Needed |
+| | bt1 | Remove Bluetooth support | [wiki](https://github.com/armbian/configng/wiki/Menu#bt1) | Ref or doc Needed |
+| | bt3 | Bluetooth Discover | [wiki](https://github.com/armbian/configng/wiki/Menu#bt3) | Ref or doc Needed |
+| | ir0 | Install Infrared support | [wiki](https://github.com/armbian/configng/wiki/Menu#ir0) | Ref or doc Needed |
+| | ir1 | Uninstall Infrared support | [wiki](https://github.com/armbian/configng/wiki/Menu#ir1) | Ref or doc Needed |
+| | n00 | Manage wifi network connections | [wiki](https://github.com/armbian/configng/wiki/Menu#n00) | Ref or doc Needed |
+| | n01 | Advanced Edit /etc/network/interface | [wiki](https://github.com/armbian/configng/wiki/Menu#n01) | Ref or doc Needed |
+| | n02 | Disconect and forget all wifi connections (Advanced) | [wiki](https://github.com/armbian/configng/wiki/Menu#n02) | Ref or doc Needed |
+| | n03 | Toggle system IPv6/IPv4 internet protical | [wiki](https://github.com/armbian/configng/wiki/Menu#n03) | Ref or doc Needed |
 
 
-## Localisation
-
-Localisation
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| l00 | Change Globla timezone (WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#l00) | Ref or doc Needed |
-| l01 | Change Locales reconfigure the language and charitorset |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#l01) | Ref or doc Needed |
-| l02 | Change Keyboard layout |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#l02) | Ref or doc Needed |
-| l03 | Change APT mirrors |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#l03) | Ref or doc Needed |
+| Localisation | ID | Description | Documents | Status |
+|:------ | -- | ----------- | --------- | ------:|
+| | l00 | Change Globla timezone (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#l00) | Ref or doc Needed |
+| | l01 | Change Locales reconfigure the language and charitorset | [wiki](https://github.com/armbian/configng/wiki/Menu#l01) | Ref or doc Needed |
+| | l02 | Change Keyboard layout | [wiki](https://github.com/armbian/configng/wiki/Menu#l02) | Ref or doc Needed |
+| | l03 | Change APT mirrors | [wiki](https://github.com/armbian/configng/wiki/Menu#l03) | Ref or doc Needed |
 
 
-## Software
-
-Run/Install 3rd party apllications
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| i00 | Update Application Repository |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#i00) | Ref or doc Needed |
-| i01 | CLI System Monitor |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#i01) | Ref or doc Needed |
+| Software | ID | Description | Documents | Status |
+|:------ | -- | ----------- | --------- | ------:|
+| | i00 | Update Application Repository | [wiki](https://github.com/armbian/configng/wiki/Menu#i00) | Ref or doc Needed |
+| | i01 | CLI System Monitor | [wiki](https://github.com/armbian/configng/wiki/Menu#i01) | Ref or doc Needed |
 
 
-## Downloads
-
-Run/Install 3rd party apllications
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| r00 | CLI System Monitor |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#r00) | Ref or doc Needed |
+| Downloads | ID | Description | Documents | Status |
+|:------ | -- | ----------- | --------- | ------:|
+| | r00 | CLI System Monitor | [wiki](https://github.com/armbian/configng/wiki/Menu#r00) | Ref or doc Needed |
 
 
-## Help
-
-About this app
-
-| Job ID | Description | Credit | Reference | Documents | Status |
-|:------ | ----------- | ----------- | --------- | --------- | ------:|
-| h00 | About This systme. (WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#h00) | Ref or doc Needed |
-| h02 | List of Config function(WIP) |  | X | [wiki](https://github.com/armbian/configng/wiki/Menu#h02) | Ref or doc Needed |
+| Help | ID | Description | Documents | Status |
+|:------ | -- | ----------- | --------- | ------:|
+| | h00 | About This systme. (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#h00) | Ref or doc Needed |
+| | h02 | List of Config function(WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#h02) | Ref or doc Needed |
 
 ***
 
