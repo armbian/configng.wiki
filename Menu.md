@@ -263,7 +263,7 @@ Jobs:
 armbianmonitor -m | show_infobox
 ~~~
 
-### D00
+### R00
 
 CLI System Monitor
 
@@ -294,8 +294,4 @@ Jobs:
 ~~~
 show_message <<< see_use
 ~~~
-
-***
-
-
 
