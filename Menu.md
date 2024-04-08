@@ -209,16 +209,6 @@ Jobs:
 armbianmonitor -m | show_infobox
 ~~~
 
-### R00
-
-CLI System Monitor
-
-Jobs:
-
-~~~
-armbianmonitor -m | show_infobox
-~~~
-
 ### H00
 
 About This systme. (WIP)

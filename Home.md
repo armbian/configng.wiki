@@ -9,9 +9,9 @@ Utility for configuring your board, adjusting services and installing applicatio
 
 ***
  
-To Configure and change global sytem settings, run the following command:
+To Configure and change global sytem settings, run the following command: with sudo
 ~~~
-sudo ./armbian-configng
+./armbian-configng
 ~~~
 
 # Start as non-root user
@@ -23,7 +23,7 @@ To use the utility as a user, run the following command:
 ***
 
 Following was updated on:
-Mon Apr  8 02:14:39 AM MST 2024.
+Mon Apr  8 02:40:59 AM MST 2024.
 
 ***
 
@@ -32,48 +32,43 @@ Mon Apr  8 02:14:39 AM MST 2024.
 
 
 | System | ID | Description | Documents | Status |
-|:------ | -- | ----------- | --------- | ------:|
-| | s01 | Enable Armbina kernal upgrades | [wiki](https://github.com/armbian/configng/wiki/Menu#s01) | Ref or doc Needed |
-| | s02 | Disable Armbina kernal upgrades | [wiki](https://github.com/armbian/configng/wiki/Menu#s02) | Ref or doc Needed |
-| | s03 | Edit the boot enviroment (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#s03) | Ref or doc Needed |
+|:------ | :-- | :----------- | --------: | ------:|
+| | S01 | Enable Armbina kernal upgrades | [wiki](https://github.com/armbian/configng/wiki/Menu#s01) | WIP |
+| | S02 | Disable Armbina kernal upgrades | [wiki](https://github.com/armbian/configng/wiki/Menu#s02) | WIP |
+| | S03 | Edit the boot enviroment (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#s03) | WIP |
 
 
 | Network | ID | Description | Documents | Status |
-|:------ | -- | ----------- | --------- | ------:|
-| | bt0 | Install Bluetooth support | [wiki](https://github.com/armbian/configng/wiki/Menu#bt0) | Ref or doc Needed |
-| | bt1 | Remove Bluetooth support | [wiki](https://github.com/armbian/configng/wiki/Menu#bt1) | Ref or doc Needed |
-| | bt3 | Bluetooth Discover | [wiki](https://github.com/armbian/configng/wiki/Menu#bt3) | Ref or doc Needed |
-| | ir0 | Install Infrared support | [wiki](https://github.com/armbian/configng/wiki/Menu#ir0) | Ref or doc Needed |
-| | ir1 | Uninstall Infrared support | [wiki](https://github.com/armbian/configng/wiki/Menu#ir1) | Ref or doc Needed |
-| | n00 | Manage wifi network connections | [wiki](https://github.com/armbian/configng/wiki/Menu#n00) | Ref or doc Needed |
-| | n01 | Advanced Edit /etc/network/interface | [wiki](https://github.com/armbian/configng/wiki/Menu#n01) | Ref or doc Needed |
-| | n02 | Disconect and forget all wifi connections (Advanced) | [wiki](https://github.com/armbian/configng/wiki/Menu#n02) | Ref or doc Needed |
-| | n03 | Toggle system IPv6/IPv4 internet protical | [wiki](https://github.com/armbian/configng/wiki/Menu#n03) | Ref or doc Needed |
+|:------ | :-- | :----------- | --------: | ------:|
+| | BT0 | Install Bluetooth support | [wiki](https://github.com/armbian/configng/wiki/Menu#bt0) | active |
+| | BT1 | Remove Bluetooth support | [wiki](https://github.com/armbian/configng/wiki/Menu#bt1) | active |
+| | BT3 | Bluetooth Discover | [wiki](https://github.com/armbian/configng/wiki/Menu#bt3) | active |
+| | IR0 | Install Infrared support | [wiki](https://github.com/armbian/configng/wiki/Menu#ir0) | active |
+| | IR1 | Uninstall Infrared support | [wiki](https://github.com/armbian/configng/wiki/Menu#ir1) | active |
+| | N00 | Manage wifi network connections | [wiki](https://github.com/armbian/configng/wiki/Menu#n00) | active |
+| | N01 | Advanced Edit /etc/network/interface | [wiki](https://github.com/armbian/configng/wiki/Menu#n01) | active |
+| | N02 | Disconect and forget all wifi connections (Advanced) | [wiki](https://github.com/armbian/configng/wiki/Menu#n02) | active |
+| | N03 | Toggle system IPv6/IPv4 internet protical | [wiki](https://github.com/armbian/configng/wiki/Menu#n03) | active |
 
 
 | Localisation | ID | Description | Documents | Status |
-|:------ | -- | ----------- | --------- | ------:|
-| | l00 | Change Globla timezone (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#l00) | Ref or doc Needed |
-| | l01 | Change Locales reconfigure the language and charitorset | [wiki](https://github.com/armbian/configng/wiki/Menu#l01) | Ref or doc Needed |
-| | l02 | Change Keyboard layout | [wiki](https://github.com/armbian/configng/wiki/Menu#l02) | Ref or doc Needed |
-| | l03 | Change APT mirrors | [wiki](https://github.com/armbian/configng/wiki/Menu#l03) | Ref or doc Needed |
+|:------ | :-- | :----------- | --------: | ------:|
+| | L00 | Change Globla timezone (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#l00) | active |
+| | L01 | Change Locales reconfigure the language and charitorset | [wiki](https://github.com/armbian/configng/wiki/Menu#l01) | active |
+| | L02 | Change Keyboard layout | [wiki](https://github.com/armbian/configng/wiki/Menu#l02) | active |
+| | L03 | Change APT mirrors | [wiki](https://github.com/armbian/configng/wiki/Menu#l03) | active |
 
 
 | Software | ID | Description | Documents | Status |
-|:------ | -- | ----------- | --------- | ------:|
-| | i00 | Update Application Repository | [wiki](https://github.com/armbian/configng/wiki/Menu#i00) | Ref or doc Needed |
-| | i01 | CLI System Monitor | [wiki](https://github.com/armbian/configng/wiki/Menu#i01) | Ref or doc Needed |
-
-
-| Downloads | ID | Description | Documents | Status |
-|:------ | -- | ----------- | --------- | ------:|
-| | r00 | CLI System Monitor | [wiki](https://github.com/armbian/configng/wiki/Menu#r00) | Ref or doc Needed |
+|:------ | :-- | :----------- | --------: | ------:|
+| | I00 | Update Application Repository | [wiki](https://github.com/armbian/configng/wiki/Menu#i00) | active |
+| | I01 | CLI System Monitor | [wiki](https://github.com/armbian/configng/wiki/Menu#i01) | active |
 
 
 | Help | ID | Description | Documents | Status |
-|:------ | -- | ----------- | --------- | ------:|
-| | h00 | About This systme. (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#h00) | Ref or doc Needed |
-| | h02 | List of Config function(WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#h02) | Ref or doc Needed |
+|:------ | :-- | :----------- | --------: | ------:|
+| | H00 | About This systme. (WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#h00) | active |
+| | H02 | List of Config function(WIP) | [wiki](https://github.com/armbian/configng/wiki/Menu#h02) | active |
 
 ***
 
