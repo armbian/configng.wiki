@@ -14,10 +14,10 @@ To Configure and change global sytem settings, run the following command: `./arm
 ***
 
 Following was updated on:
-Thu Apr 11 01:52:00 AM MST 2024.
+Thu Apr 11 02:13:08 AM MST 2024.
 
 ***
-- **System** -  System wide and admin settings
+- ## **System** 
   - **S01** - Description: Enable Armbina kernal upgrades
     - Status: [WIP](https://github.com/armbian/configng/wiki/Menu#s01)
   - **S02** - Description: Disable Armbina kernal upgrades
@@ -26,7 +26,7 @@ Thu Apr 11 01:52:00 AM MST 2024.
     - Status: [WIP](https://github.com/armbian/configng/wiki/Menu#s03)
 
 
-- **Network** -  Wireless, Ethernet, and Network settings
+- ## **Network** 
   - **BT0** - Description: Install Bluetooth support
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#bt0)
   - **BT1** - Description: Remove Bluetooth support
@@ -47,7 +47,7 @@ Thu Apr 11 01:52:00 AM MST 2024.
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#n03)
 
 
-- **Localisation** -  Localisation
+- ## **Localisation** 
   - **L00** - Description: Change Globla timezone (WIP)
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#l00)
   - **L01** - Description: Change Locales reconfigure the language and charitorset
@@ -58,14 +58,14 @@ Thu Apr 11 01:52:00 AM MST 2024.
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#l03)
 
 
-- **Software** -  Run/Install 3rd party apllications
+- ## **Software** 
   - **I00** - Description: Update Application Repository
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#i00)
   - **I01** - Description: CLI System Monitor
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#i01)
 
 
-- **Help** -  About this app
+- ## **Help** 
   - **H00** - Description: About This systme. (WIP)
     - Status: [review](https://github.com/armbian/configng/wiki/Menu#h00)
   - **H02** - Description: List of Config function(WIP)
@@ -75,7 +75,7 @@ Thu Apr 11 01:52:00 AM MST 2024.
 ***
 
 # Development
-get the lastet version of the utility by running the following command:
+get the latest version of the utility by running the following command:
 
 ~~~
 git clone https://github.com/armbian/configng.git
@@ -86,6 +86,5 @@ cd configng
 
 ## Note:
 >
-> The Bash procedures embedded within the JSON structure are meticulously designed with a focus on clear naming conventions and the simplicity of key pairs. These procedures serve multiple purposes, including facilitating the generation of content in various formats, such as Whiptail, YAML, Markdown, and others. Moreover, they are utilized for evaluation and execution of commands outlined in the JSON structure.
+> The Bash procedures embedded within the JSON structure are meticulously designed with a focus on clear naming conventions and the simplicity of key pairs. These procedures serve multiple purposes, including facilitating the generation of content in various formats, such as Whiptail, Markdown, json out and others. Moreover, they are utilized for evaluation and execution of commands outlined in the JSON structure.
 >
-> By adhering to consistent naming conventions and emphasizing the simplicity of key pairs, the application aims to streamline the output generation process. This approach attemps to enhances the versatility and usability of the application, accommodating different preferences for data formats and enabling direct execution of specified commands.
