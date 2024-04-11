@@ -9,7 +9,9 @@ Enable Armbina kernal upgrades
 Jobs:
 
 ~~~
-get_user_continue "This will allow apt to update boot critical items Continue?" process_input
+get_user_continue "This will allow apt to update boot critical items
+
+  Continue?" process_input
 set_safe_boot unhold
 ~~~
 

@@ -14,7 +14,7 @@ To Configure and change global sytem settings, run the following command: `./arm
 ***
 
 Following was updated on:
-Thu Apr 11 02:13:08 AM MST 2024.
+Thu Apr 11 02:23:43 AM MST 2024.
 
 ***
 - ## **System** 
@@ -75,7 +75,7 @@ Thu Apr 11 02:13:08 AM MST 2024.
 ***
 
 # Development
-get the latest version of the utility by running the following command:
+get the lastet version of the utility by running the following command:
 
 ~~~
 git clone https://github.com/armbian/configng.git
