@@ -1,12 +1,11 @@
 # Categories
-1. Network  - Ethernet Wireless Bluetooth Access Point    
-2. Locales  - Locale Language Region Time Keyboard      
-3. System   - System and Security                        
-4. SoftWare - Third-party applications                 
-
+- Network Software: Software related to network management (e.g., Wi-Fi, VPN) should be placed in config.ng.network.sh.
+- System Software: This includes core system tools or utilities like kernel updates or driver installations and belongs in config.ng.system.sh.
+- Third-Party Software: Any non-system software, such as user-installed applications (e.g., development tools, media players), should go in config.ng.software.sh.
+- Localization: Functions related to configuring language settings, locale, time zone, or keyboard layouts should be placed in config.ng.localization.sh.
 # Function Naming Convention
 
-This project uses the following naming convention for functions:
+Naming convention for functions:
 ## Admin sudo user
 ### main function groups system and security
 - `see_`: used for retrieving or viewing values  `apt-cashe grep something` `ls -h`  `cat file.txt`  `lsblk`
@@ -25,11 +24,4 @@ Please use these prefixes consistently when naming functions in this project.
 - `ls --help`  Shows advanced flag options
 - `p7zip -h`   Shows simple flag options
 - `git --help` Shows advanced non flag options
-
-## Base Example.
-potentially build to any of the with previous
-```bash
-
-```
-
 
