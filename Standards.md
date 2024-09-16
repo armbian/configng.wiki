@@ -1,6 +1,4 @@
-# Naming Convention
-
-## Categories
+# Categories
 1. Network  - Ethernet Wireless Bluetooth Access Point    
 2. Locales  - Locale Language Region Time Keyboard      
 3. System   - System and Security                        
