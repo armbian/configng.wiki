@@ -1,9 +1,15 @@
-# Glossary for Armbian Config
-
-## GHA (GitHub Actions)
-**Definition**: A CI/CD service provided by GitHub to automate workflows directly in the GitHub repository.  
-**Example Usage**:
-- Found in `.github/workflows/labels-from-yml.yml`:
-  ```yaml
-  name: Sync Labels from YAML
-  run-name: Sync Labels from YML on ${{ github.event_name }}
+Glossary for Armbian Config
+Abbreviations
+GHA - GitHub Actions
+CLI - Command Line Interface
+CD/CI - Continuous Deployment/Continuous Integration
+PR - Pull Request
+API - Application Programming Interface
+TUI - Text User Interface
+JSON - JavaScript Object Notation
+NFS - Network File System
+ZFS - Zettabyte File System
+SSH - Secure Shell
+VPN - Virtual Private Network
+KVM - Kernel-based Virtual Machine (virtualization technology)
+KVMs - Keyboard, Video, Mouse switch
