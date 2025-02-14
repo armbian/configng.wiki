@@ -1,4 +1,8 @@
-# Glossary for Armbian Config
+# Glossary for Armbian Config  
+
+## Available Commands  
+In **Armbian-config**,The help messages referring to "Available Commands" specifically refer to commands that are conditionally listed in the help message. 
+
 
 ## Setup (noun)
 In Linux system configuration and customization
