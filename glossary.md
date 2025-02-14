@@ -16,10 +16,6 @@ The term setup refers to the comprehensive process of installing, configuring, a
 - Personalization
 - Related Concepts:
 
-### Tuning: Adjusting system parameters for optimal performance.
-Adaptation: Modifying system settings to meet specific user or application requirements.
-In essence, setup is the art of systematically crafting a Linux ecosystem that aligns with both functional needs and performance goals.
-
 ## Remove (verb)
 In Linux system configuration and customization
 
